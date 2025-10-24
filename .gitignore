@@ -1,0 +1,35 @@
+# OS files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Editor/IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Claude Code local settings (keep project settings)
+.claude/settings.local.json
+
+# Build artifacts
+dist/
+build/
+output/
+
+# Node modules (if using any web tools)
+node_modules/
+package-lock.json
+
+# Python (if prototyping generators)
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+
