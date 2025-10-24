@@ -22,7 +22,6 @@ This project adapts the grammatical structures of party games like Cards Against
 
 Drawing from:
 - Anthony Dunne and Fiona Raby's *Speculative Everything*
-- Walidah Imarisha's *Octavia's Brood*
 - Cards Against Humanity, Apples to Apples, The Metagame, Superfight
 - Participatory design and futures studies
 

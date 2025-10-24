@@ -1,0 +1,32 @@
+{
+  "prompt_cards": [
+    {
+      "id": "p001",
+      "text": "In 2045, what will we all agree on needing?",
+      "blanks": 1,
+      "category": "society",
+      "tags": ["future", "consensus", "needs", "optimistic"]
+    },
+    {
+      "id": "p002",
+      "text": "In the future, ____ will be a human right.",
+      "blanks": 1,
+      "category": "society",
+      "tags": ["rights", "future", "values", "policy"]
+    },
+    {
+      "id": "p003",
+      "text": "In 2050, ____ became mandatory.",
+      "blanks": 1,
+      "category": "society",
+      "tags": ["policy", "regulation", "2050"]
+    },
+    {
+      "id": "p004",
+      "text": "The thing that finally solved ____ was ____.",
+      "blanks": 2,
+      "category": "innovation",
+      "tags": ["solutions", "problems", "optimistic"]
+    }
+  ]
+}

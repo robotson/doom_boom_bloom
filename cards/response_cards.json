@@ -1,0 +1,64 @@
+{
+  "response_cards": [
+    {
+      "id": "r001",
+      "text": "universal basic income",
+      "category": "social-change",
+      "tags": ["economics", "policy", "work"]
+    },
+    {
+      "id": "r002",
+      "text": "climate refugees",
+      "category": "challenges",
+      "tags": ["environment", "migration", "crisis"]
+    },
+    {
+      "id": "r003",
+      "text": "AI companions",
+      "category": "emerging-tech",
+      "tags": ["ai", "relationships", "loneliness"]
+    },
+    {
+      "id": "r004",
+      "text": "a global internet outage",
+      "category": "challenges",
+      "tags": ["technology", "crisis", "infrastructure"]
+    },
+    {
+      "id": "r005",
+      "text": "deepfakes",
+      "category": "emerging-tech",
+      "tags": ["ai", "misinformation", "media"]
+    },
+    {
+      "id": "r006",
+      "text": "lab grown meat",
+      "category": "emerging-tech",
+      "tags": ["food", "sustainability", "biotech", "climate"]
+    },
+    {
+      "id": "r007",
+      "text": "microplastics",
+      "category": "challenges",
+      "tags": ["pollution", "health", "environment"]
+    },
+    {
+      "id": "r008",
+      "text": "robo-taxis",
+      "category": "emerging-tech",
+      "tags": ["transportation", "automation", "urban-life"]
+    },
+    {
+      "id": "r009",
+      "text": "space tourism",
+      "category": "emerging-tech",
+      "tags": ["space", "luxury", "transportation"]
+    },
+    {
+      "id": "r010",
+      "text": "brain-computer interfaces",
+      "category": "emerging-tech",
+      "tags": ["neuroscience", "technology", "accessibility"]
+    }
+  ]
+}
